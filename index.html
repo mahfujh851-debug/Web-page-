@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Hanging Lamp</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="room">
+
+        <div class="wall-light"></div>
+
+        <div class="lamp-container">
+
+            <div class="wire"></div>
+
+            <div class="lamp">
+                <div class="lamp-glow"></div>
+                <div class="lamp-shade"></div>
+
+                <div class="hanging-point" onclick="toggleLamp()">
+                    Touch
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="content">
+
+    <h1>Welcome</h1>
+
+    <p>
+        Touch the hanging point to turn the anime lamp ON/OFF
+    </p>
+
+    <input 
+        type="text" 
+        placeholder="Enter your name"
+        id="nameInput"
+    >
+
+    <button onclick="showName()">
+        Enter
+    </button>
+
+    <h2 id="displayName"></h2>
+
+</div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
